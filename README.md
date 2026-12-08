@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/icon.ico" alt="Dynamic Island" width="128" height="128">
+<img src="Images/icon.ico" alt="Dynamic Island" width="128" height="128">
 
 # [Dynamic Island for Windows](../../releases/latest)
 
