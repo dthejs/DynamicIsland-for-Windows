@@ -1,18 +1,23 @@
-[README.md](https://github.com/user-attachments/files/36056139/README.md)
 <div align="center">
 
-# Dynamic Island for Windows
+<img src="docs/logo.png" alt="Dynamic Island" width="128" height="128">
+
+# [Dynamic Island for Windows](../../releases/latest)
 
 **Динамический остров для Windows. Как на iPhone, только на твоём рабочем столе.**
 
 Управляй музыкой из любого плеера, смотри время и погоду. Без лишних окон.
+
+**Скачать бесплатно**
+
+[![Скачать для Windows](https://img.shields.io/badge/СКАЧАТЬ-WINDOWS-E5173F?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)](#установка)
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](#сборка-из-исходников)
 [![WPF](https://img.shields.io/badge/UI-WPF-5C2D91)](#сборка-из-исходников)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
 
-[Скачать](../../releases/latest) · [Возможности](#что-внутри) · [Горячие клавиши](#управление) · [Сборка](#сборка-из-исходников)
+[Возможности](#что-внутри) · [Горячие клавиши](#управление) · [Установка](#установка) · [Сборка](#сборка-из-исходников)
 
 </div>
 
